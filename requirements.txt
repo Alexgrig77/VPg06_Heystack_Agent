@@ -1,0 +1,7 @@
+python-dotenv
+pinecone
+openai
+pyTelegramBotAPI
+haystack-ai
+pinecone-haystack
+requests
